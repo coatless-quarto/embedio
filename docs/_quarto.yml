@@ -9,6 +9,13 @@ website:
   repo-url: https://github.com/coatless-quarto/embedio/
   repo-actions: [edit, issue]
   sidebar:
+    logo:
+      light:
+        path: "embedio-animated-logo.svg"
+        alt: "A hexagon logo for the embedio extension."
+      dark:
+        path: "embedio-animated-logo-dark.svg"
+        alt: "A hexagon logo for the embedio extension."
     style: "floating"
     search: true
     tools:

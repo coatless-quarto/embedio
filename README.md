@@ -1,4 +1,4 @@
-# embedio: Shortcodes for Embedding in Quarto <img src="logo-embedio.png" align ="right" alt="" width ="150"/>
+# embedio: Shortcodes for Embedding in Quarto <picture><source media="(prefers-color-scheme: dark)" srcset="docs/embedio-animated-logo-dark.svg"><img src="docs/embedio-animated-logo.svg" align ="right" alt="" width ="150"/></picture>
 
 The `embedio` shortcode extension allows you to incorporate different file types into Quarto HTML documents by using Quarto's shortcode mechanism. The shortcodes expand out to be valid HTML.
 
